@@ -1,9 +1,19 @@
 # 🌾 AgriClimate Analytics
 ### End-to-End Data Analytics Project | AWS S3 | Snowflake | SQL | Power BI
 
-![AWS](https://img.shields.io/badge/AWS-S3-orange?logo=amazonaws)
-![Snowflake](https://img.shields.io/badge/Snowflake-SQL-29B5E8?logo=snowflake)
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi)
+## 📊 Power BI Dashboard Screenshots
+
+### 🌧️ Rainfall Analysis
+![Rainfall Analysis](ScreenShot/rainfall.png)
+
+### 🌡️ Temperature Analysis
+![Temperature Analysis](ScreenShot/temperature.png)
+
+### 💧 Humidity Analysis
+![Humidity Analysis](ScreenShot/humidity.png)
+
+### 🌾 Crop Yield Analysis
+![Crop Yield Analysis](ScreenShot/yield.png)
 
 ## 📌 About the Project
 
